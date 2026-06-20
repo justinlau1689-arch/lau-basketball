@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LAU — Premium composite basketball engineered for superior grip, precision, and pro-level performance. Official Size 7.">
+  <meta name="keywords" content="LAU basketball, premium basketball, composite leather, size 7, sports equipment">
+  <title>LAU Basketball | Play Beyond Limits</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo">
+        <span class="navbar__logo-mark">LAU</span>
+        <span class="navbar__logo-sub">Basketball</span>
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="navbar__nav" id="navMenu">
+        <ul class="navbar__list">
+          <li><a href="#product" class="navbar__link">Product</a></li>
+          <li><a href="#features" class="navbar__link">Features</a></li>
+          <li><a href="#details" class="navbar__link">Details</a></li>
+          <li><a href="#gallery" class="navbar__link">Gallery</a></li>
+          <li><a href="#testimonials" class="navbar__link">Reviews</a></li>
+        </ul>
+        <a href="#cta" class="btn btn--primary btn--sm navbar__cta">Shop Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <video class="hero__video" autoplay muted loop playsinline aria-hidden="true">
+        <source src="lau scene 1.mp4" type="video/mp4">
+      </video>
+      <div class="hero__overlay"></div>
+      <canvas class="hero__particles" id="heroParticles" aria-hidden="true"></canvas>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow" data-aos="fade-up" data-aos-delay="100">Premium Performance Equipment</p>
+          <h1 class="hero__title" data-aos="fade-up" data-aos-delay="200">PLAY BEYOND LIMITS</h1>
+          <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="300">
+            Premium composite basketball engineered for superior grip, precision, and pro-level performance.
+          </p>
+          <div class="hero__actions" data-aos="fade-up" data-aos-delay="400">
+            <a href="#cta" class="btn btn--primary">Shop Now</a>
+            <a href="#product" class="btn btn--outline">Learn More</a>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-aos="zoom-in" data-aos-delay="500">
+          <div class="hero__ball-wrap">
+            <div class="hero__ball-glow"></div>
+            <img src="ball-removebg-preview.png" alt="LAU Premium Composite Basketball" class="hero__ball" id="heroBall">
+          </div>
+        </div>
+      </div>
+
+      <a href="#product" class="hero__scroll" aria-label="Scroll to product">
+        <span>Scroll</span>
+        <i class="fa-solid fa-chevron-down"></i>
+      </a>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="product section" id="product">
+      <div class="container">
+        <div class="product__grid">
+          <div class="product__media" data-aos="fade-right">
+            <div class="product__image-wrap">
+              <img src="ball.png" alt="Meet the LAU Basketball" class="product__image">
+              <div class="product__badge">Official Size 7</div>
+            </div>
+          </div>
+
+          <div class="product__info">
+            <span class="section__eyebrow" data-aos="fade-up">The Signature Ball</span>
+            <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Meet the LAU Basketball</h2>
+            <p class="section__text" data-aos="fade-up" data-aos-delay="200">
+              Crafted for athletes who demand excellence. The LAU Basketball combines premium composite leather
+              with precision engineering to deliver unmatched control on every dribble, pass, and shot.
+            </p>
+
+            <div class="product__features">
+              <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-card__icon"><i class="fa-solid fa-basketball"></i></div>
+                <div>
+                  <h3 class="feature-card__title">Premium Composite Leather</h3>
+                  <p class="feature-card__text">Soft-touch surface that breaks in perfectly for game-day feel.</p>
+                </div>
+              </article>
+              <article class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-card__icon"><i class="fa-solid fa-hand"></i></div>
+                <div>
+                  <h3 class="feature-card__title">Superior Grip</h3>
+                  <p class="feature-card__text">Deep pebble texture for confident handling in every condition.</p>
+                </div>
+              </article>
+              <article class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-card__icon"><i class="fa-solid fa-building-columns"></i></div>
+                <div>
+                  <h3 class="feature-card__title">Indoor &amp; Outdoor Use</h3>
+                  <p class="feature-card__text">Built to perform on hardwood, asphalt, and every court in between.</p>
+                </div>
+              </article>
+              <article class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="feature-card__icon"><i class="fa-solid fa-trophy"></i></div>
+                <div>
+                  <h3 class="feature-card__title">Professional Performance</h3>
+                  <p class="feature-card__text">NBA-standard size and weight for elite-level consistency.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Premium Features -->
+    <section class="features section section--dark" id="features">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__eyebrow" data-aos="fade-up">Why LAU</span>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Engineered for Champions</h2>
+          <p class="section__text section__text--center" data-aos="fade-up" data-aos-delay="200">
+            Every detail is designed to elevate your game from the first bounce to the final buzzer.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="premium-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="premium-card__icon"><i class="fa-solid fa-hand-fist"></i></div>
+            <h3 class="premium-card__title">Superior Grip</h3>
+            <p class="premium-card__text">Enhanced control in every play.</p>
+          </article>
+          <article class="premium-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="premium-card__icon"><i class="fa-solid fa-ruler-combined"></i></div>
+            <h3 class="premium-card__title">Official Size 7</h3>
+            <p class="premium-card__text">NBA-standard size and weight.</p>
+          </article>
+          <article class="premium-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="premium-card__icon"><i class="fa-solid fa-sun"></i></div>
+            <h3 class="premium-card__title">Indoor &amp; Outdoor</h3>
+            <p class="premium-card__text">Built for any court.</p>
+          </article>
+          <article class="premium-card" data-aos="fade-up" data-aos-delay="400">
+            <div class="premium-card__icon"><i class="fa-solid fa-bolt"></i></div>
+            <h3 class="premium-card__title">Pro-Level Performance</h3>
+            <p class="premium-card__text">Consistency and durability.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Detail -->
+    <section class="details section" id="details">
+      <div class="container">
+
+        <article class="detail-row">
+          <div class="detail-row__media" data-aos="fade-right">
+            <div class="detail-row__image-wrap reveal-image">
+              <img src="ball.png" alt="Premium Composite Leather" class="detail-row__image">
+            </div>
+          </div>
+          <div class="detail-row__content" data-aos="fade-left">
+            <span class="section__eyebrow">Material</span>
+            <h2 class="section__title">Premium Composite Leather</h2>
+            <p class="section__text">
+              Our proprietary composite leather blend delivers the soft, responsive touch of a game-ready ball
+              from day one. Engineered pebble channels maximize surface contact for unmatched ball control.
+            </p>
+            <ul class="detail-list">
+              <li><i class="fa-solid fa-check"></i> Maximum Control</li>
+              <li><i class="fa-solid fa-check"></i> Elite Craftsmanship</li>
+              <li><i class="fa-solid fa-check"></i> Engineered for Performance</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="detail-row detail-row--reverse">
+          <div class="detail-row__media" data-aos="fade-left">
+            <div class="detail-row__video-wrap reveal-image">
+              <video class="detail-row__video" autoplay muted loop playsinline>
+                <source src="lau scene 2.mp4" type="video/mp4">
+              </video>
+            </div>
+          </div>
+          <div class="detail-row__content" data-aos="fade-right">
+            <span class="section__eyebrow">Precision</span>
+            <h2 class="section__title">Maximum Control</h2>
+            <p class="section__text">
+              Every groove and panel is calibrated for perfect symmetry. Whether you're running the fast break
+              or draining clutch free throws, LAU responds to your touch with surgical precision.
+            </p>
+            <ul class="detail-list">
+              <li><i class="fa-solid fa-check"></i> Balanced weight distribution</li>
+              <li><i class="fa-solid fa-check"></i> True bounce consistency</li>
+              <li><i class="fa-solid fa-check"></i> All-weather durability</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="detail-row">
+          <div class="detail-row__media" data-aos="fade-right">
+            <div class="detail-row__image-wrap reveal-image">
+              <img src="ball.png" alt="Elite Craftsmanship" class="detail-row__image detail-row__image--zoom">
+            </div>
+          </div>
+          <div class="detail-row__content" data-aos="fade-left">
+            <span class="section__eyebrow">Craftsmanship</span>
+            <h2 class="section__title">Elite Craftsmanship</h2>
+            <p class="section__text">
+              Hand-inspected and quality-tested to meet the highest standards. The LAU Basketball is built
+              to withstand thousands of hours of intense play without losing its shape or grip.
+            </p>
+            <ul class="detail-list">
+              <li><i class="fa-solid fa-check"></i> Reinforced bladder construction</li>
+              <li><i class="fa-solid fa-check"></i> Deep-channel design</li>
+              <li><i class="fa-solid fa-check"></i> Pro-level air retention</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats section section--dark" id="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <article class="stat-card" data-aos="zoom-in" data-aos-delay="100">
+            <span class="stat-card__number" data-target="1000" data-suffix="+">0</span>
+            <span class="stat-card__label">Players</span>
+          </article>
+          <article class="stat-card" data-aos="zoom-in" data-aos-delay="200">
+            <span class="stat-card__number" data-target="98" data-suffix="%">0</span>
+            <span class="stat-card__label">Satisfaction</span>
+          </article>
+          <article class="stat-card" data-aos="zoom-in" data-aos-delay="300">
+            <span class="stat-card__number" data-target="7" data-prefix="Size " data-suffix="">0</span>
+            <span class="stat-card__label">Official Size</span>
+          </article>
+          <article class="stat-card" data-aos="zoom-in" data-aos-delay="400">
+            <span class="stat-card__number stat-card__number--text" data-text="Indoor + Outdoor">Indoor + Outdoor</span>
+            <span class="stat-card__label">Versatility</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section" id="testimonials">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__eyebrow" data-aos="fade-up">Testimonials</span>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">Trusted by Athletes</h2>
+        </div>
+
+        <div class="testimonials__grid">
+          <article class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">
+              "The grip on the LAU ball is incredible. I can feel the difference in my handles and my shooting
+              percentage has gone up since I switched."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">MJ</div>
+              <div>
+                <strong class="testimonial-card__name">Marcus Johnson</strong>
+                <span class="testimonial-card__role">College Point Guard</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">
+              "Finally a ball that performs equally well outdoors and indoors. The composite leather feels
+              premium and holds up season after season."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">SR</div>
+              <div>
+                <strong class="testimonial-card__name">Sarah Rodriguez</strong>
+                <span class="testimonial-card__role">Semi-Pro Forward</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__text">
+              "As a coach, I recommend LAU to all my players. Official size 7, perfect weight, and the
+              durability is unmatched. This is a pro-level ball."
+            </p>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar">DK</div>
+              <div>
+                <strong class="testimonial-card__name">Coach David Kim</strong>
+                <span class="testimonial-card__role">High School Head Coach</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery section section--dark" id="gallery">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__eyebrow" data-aos="fade-up">Gallery</span>
+          <h2 class="section__title" data-aos="fade-up" data-aos-delay="100">The LAU Experience</h2>
+        </div>
+
+        <div class="gallery__grid">
+          <button class="gallery__item" data-aos="fade-up" data-aos-delay="100"
+            data-lightbox="image" data-src="ball.png" data-caption="LAU Premium Composite Basketball">
+            <img src="ball.png" alt="LAU Basketball product shot">
+            <div class="gallery__overlay"><i class="fa-solid fa-expand"></i></div>
+          </button>
+          <button class="gallery__item gallery__item--wide" data-aos="fade-up" data-aos-delay="200"
+            data-lightbox="video" data-src="lau scene 1.mp4" data-caption="LAU in Action — Scene 1">
+            <video muted loop playsinline class="gallery__thumb">
+              <source src="lau scene 1.mp4" type="video/mp4">
+            </video>
+            <div class="gallery__overlay"><i class="fa-solid fa-play"></i></div>
+          </button>
+          <button class="gallery__item" data-aos="fade-up" data-aos-delay="300"
+            data-lightbox="image" data-src="ball.png" data-caption="Official Size 7 — Premium Leather">
+            <img src="ball.png" alt="LAU Basketball detail" style="object-position: center top;">
+            <div class="gallery__overlay"><i class="fa-solid fa-expand"></i></div>
+          </button>
+          <button class="gallery__item gallery__item--wide" data-aos="fade-up" data-aos-delay="400"
+            data-lightbox="video" data-src="lau scene 2.mp4" data-caption="LAU in Action — Scene 2">
+            <video muted loop playsinline class="gallery__thumb">
+              <source src="lau scene 2.mp4" type="video/mp4">
+            </video>
+            <div class="gallery__overlay"><i class="fa-solid fa-play"></i></div>
+          </button>
+          <button class="gallery__item" data-aos="fade-up" data-aos-delay="500"
+            data-lightbox="image" data-src="ball.png" data-caption="Performance Composite — Game Day Feel">
+            <img src="ball.png" alt="LAU Basketball branding">
+            <div class="gallery__overlay"><i class="fa-solid fa-expand"></i></div>
+          </button>
+          <button class="gallery__item" data-aos="fade-up" data-aos-delay="600"
+            data-lightbox="image" data-src="ball.png" data-caption="LAU — Play Beyond Limits">
+            <img src="ball.png" alt="LAU Basketball close-up" style="transform: scale(1.3);">
+            <div class="gallery__overlay"><i class="fa-solid fa-expand"></i></div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta section" id="cta">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="container cta__inner" data-aos="fade-up">
+        <h2 class="cta__title">Ready To Elevate Your Game?</h2>
+        <p class="cta__text">
+          Join thousands of players who trust LAU for superior grip, precision, and pro-level performance.
+        </p>
+        <a href="#" class="btn btn--primary btn--lg">Get Your LAU Basketball</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="#hero" class="footer__logo">
+          <span class="navbar__logo-mark">LAU</span>
+          <span class="navbar__logo-sub">Basketball</span>
+        </a>
+        <p class="footer__tagline">Premium composite basketball for athletes who play beyond limits.</p>
+        <div class="footer__social">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer__links">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#product">LAU Basketball</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#cta">Buy Now</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Warranty</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 LAU Basketball. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Media viewer" hidden>
+    <button class="lightbox__close" id="lightboxClose" aria-label="Close lightbox">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+    <div class="lightbox__content" id="lightboxContent"></div>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
